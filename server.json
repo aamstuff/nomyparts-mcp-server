@@ -1,0 +1,10 @@
+{
+  "name": "com.nomyparts/open-data",
+  "description": "Read-only catalog of components for professional drones and eVTOL aircraft: products, manufacturers and specifications with units and sources.",
+  "version": "1.0.0",
+  "repository": { "url": "https://github.com/aamstuff/nomyparts-mcp-server", "source": "github" },
+  "websiteUrl": "https://www.nomyparts.com/developers/",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://nomyparts-open-data.nomyparts.workers.dev/mcp" }
+  ]
+}

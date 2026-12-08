@@ -1,0 +1,17 @@
+# Worker of an open catalog: a read-only JSON API (/api/…) and a remote MCP server (/mcp) over the files a site publishes.
+# Free Workers plan, no database and no secrets. Edit the variables, then: wrangler deploy
+name = "open-data-mcp"
+main = "src/worker.js"
+compatibility_date = "2026-09-01"
+
+[vars]
+SITE_URL = "https://www.example.com"
+SITE_NAME = "Example"
+DESCRIPTION = "Read-only catalog of products, manufacturers and specifications."
+ATTRIBUTION = "Source: Example, {url}"
+LICENSE = "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
+DOCS_URL = "https://www.example.com/developers/"
+ICON_URL = "https://www.example.com/icon-512.png"
+
+[observability]
+enabled = true
