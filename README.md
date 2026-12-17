@@ -1,5 +1,7 @@
 # NomyParts open-data MCP server
 
+[![NomyParts open data MCP connector](https://glama.ai/mcp/connectors/com.nomyparts/open-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.nomyparts/open-data)
+
 A remote, **read-only** [Model Context Protocol](https://modelcontextprotocol.io) server over the
 [NomyParts](https://www.nomyparts.com) catalog of components for professional drones and eVTOL aircraft: products,
 manufacturers and specifications, each value with its unit and the page it comes from. It is a Cloudflare Worker with no
