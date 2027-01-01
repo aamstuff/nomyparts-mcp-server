@@ -1,6 +1,8 @@
 # NomyParts open-data MCP server
 
 [![NomyParts open data MCP connector](https://glama.ai/mcp/connectors/com.nomyparts/open-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.nomyparts/open-data)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aamstuff-nomyparts-mcp-server-7f8752f2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aamstuff-nomyparts-mcp-server-7f8752f2)
+
 
 A remote, **read-only** [Model Context Protocol](https://modelcontextprotocol.io) server over the
 [NomyParts](https://www.nomyparts.com) catalog of components for professional drones and eVTOL aircraft: products,
